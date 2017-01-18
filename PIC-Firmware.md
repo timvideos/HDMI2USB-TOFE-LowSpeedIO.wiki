@@ -12,7 +12,7 @@ Access to the following features via both the USB command line interface and the
 
 # Firmware
 
-The firmware can be found on the ["firmware" branch](https://github.com/timvideos/HDMI2USB-TOFE-LowSpeedIO/tree/firmware). At some point this branch will be merged into the main repo.
+The firmware can be found on the [firmware directory in the "firmware" branch](https://github.com/timvideos/HDMI2USB-TOFE-LowSpeedIO/tree/firmware/firmware). At some point this branch will be merged into the main repo.
 
 See README for more information.
 
